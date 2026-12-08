@@ -16,10 +16,12 @@ seinem Tempo, der eine in 1 Jahr, der andere in 3, der nächste in 5.
 
 ## Bibeltext
 
-Gelesen wird in der Lutherbibel 2017, jeder in seiner eigenen Bibel oder App. Die Teile enthalten nur
-Stellenangaben und eigene Zusammenfassungen, keine Bibelzitate. Kapitel in Luther-Zählung: in der Lutherbibel
-hat Joel 4 Kapitel und Maleachi 3, darum stehen die Schritte 837, 838 und 841 hier anders als in
-`3y_plan_de.csv`.
+Empfohlen ist die Elberfelder Bibel von 1905 (die Fassung von 1905, nicht die überarbeitete Elberfelder;
+gemeinfrei), jede andere deutsche Bibel geht auch. Die Teile enthalten nur Stellenangaben und eigene
+Zusammenfassungen, keine Bibelzitate außer zwei kurzen Sprachbeispielen in der Einleitung. Die Kapitelzählung folgt `3y_plan_de.csv` und digitalen Ausgaben der
+Elberfelder 1905 wie biblia.com (Joel 3 Kapitel, Maleachi 4). Die meisten deutschen Bibeln zählen dort wie die hebräische Bibel
+(Joel 4, Maleachi 3); darum nennen die Schritte 837, 838, 840 und 841 beide Zählungen. Die Verheißung des Geistes
+steht in Joel 2,28-32, in vielen Bibeln Joel 3,1-5.
 
 ## Geprüft
 

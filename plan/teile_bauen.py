@@ -33,13 +33,14 @@ TEILE = [
     (1024, 1095, "Lukas, Johannes und die Offenbarung"),
 ]
 
-# Die deutsche Datei folgt der englischen Kapitelzählung. In der Lutherbibel hat Joel 4 Kapitel und
-# Maleachi 3. Diese Schritte zeigen wir in Luther-Zählung.
-LUTHER = {
-    ("837", "Maleachi 3"): "Maleachi 3,1-18",
-    ("838", "Maleachi 4"): "Maleachi 3,19-24",
-    ("840", "Joel 2"): "Joel 2",
-    ("841", "Joel 3"): "Joel 3 und 4",
+# Die deutsche Datei folgt der englischen Kapitelzählung, wie die digitalen Ausgaben der Elberfelder 1905
+# (Joel 3 Kapitel, Maleachi 4). Die meisten deutschen Bibeln zählen wie die hebräische Bibel (Joel 4, Maleachi 3).
+# An diesen Schritten nennen wir beide Zählungen.
+ZWEI_ZAEHLUNGEN = {
+    ("837", "Maleachi 3"): "Maleachi 3 (in vielen Bibeln Maleachi 3,1-18)",
+    ("838", "Maleachi 4"): "Maleachi 4 (in vielen Bibeln Maleachi 3,19-24)",
+    ("840", "Joel 2"): "Joel 2 (in vielen Bibeln Joel 2 und 3)",
+    ("841", "Joel 3"): "Joel 3 (in vielen Bibeln Joel 4)",
 }
 
 
@@ -55,7 +56,7 @@ def lies_plan():
                         s["videos"].append((r[b], r[l]))
             else:
                 t = r["Bibeltext / Video"]
-                s["text"].append(LUTHER.get((tag, t), t))
+                s["text"].append(ZWEI_ZAEHLUNGEN.get((tag, t), t))
     return schritte
 
 
@@ -98,7 +99,7 @@ def baue(schritte, haeppchen):
         "",
         "<!-- Erzeugt mit `python plan/teile_bauen.py` aus `read_plans/3y_plan_de.csv` "
         "(Reihenfolge) und `plan/teile.csv` (Einteilung, Titel, ein Satz je Teil). Nicht von Hand "
-        "ändern, sondern die beiden Quellen. Joel und Maleachi sind auf Luther-Zählung umgestellt. -->",
+        "ändern, sondern die beiden Quellen. Bei Joel und Maleachi stehen beide Kapitelzählungen. -->",
         "",
         f"Die Bibel ist eine Sammlung vieler Bücher. Dieser Plan führt in {max(schritte) // 1000}."
         f"{max(schritte) % 1000:03d} Schritten durch die 66 Bücher, die alle Kirchen gemeinsam haben. Ein Schritt ist ein Kapitel, manchmal zwei kurze oder ein paar Psalmen. Die Schritte "
@@ -108,8 +109,16 @@ def baue(schritte, haeppchen):
         "**So liest du eine Angabe:** 1. Mose 3 heißt: Buch 1. Mose, Kapitel 3. Nehemia 9,5-37 heißt: "
         "Buch Nehemia, Kapitel 9, Verse 5 bis 37.",
         "",
-        "**Wo du liest:** in der Lutherbibel 2017, als Buch, in einer Bibel-App oder online bei der Deutschen "
-        "Bibelgesellschaft (die-bibel.de).",
+        "**Wo du liest:** in einer deutschen Bibel deiner Wahl, als Buch oder in einer Bibel-App. Wir lesen "
+        "in der Elberfelder Bibel von 1905, kostenlos zum Beispiel auf biblia.com (\"Elberfelder 1905\"). Wähl "
+        "die Fassung mit der Jahreszahl 1905 im Namen; die neuere Elberfelder ist eine überarbeitete Fassung. Die Sprache von 1905 ist über hundert "
+        "Jahre alt (\"daß\", \"Kommet mir nach\", Matthäus 4,19). Gott heißt dort oft \"Jehova\", eine alte Schreibweise seines "
+        "Namens; andere Bibeln schreiben dafür \"der HERR\". Ist dir das zu holprig, nimm eine heutige Übersetzung. "
+        "Der Plan passt genauso.",
+        "",
+        "**Joel und Maleachi:** Hier zählen Bibeln die Kapitel verschieden. Der Plan nennt an diesen Stellen beide "
+        "Zählungen, etwa \"Maleachi 4 (in vielen Bibeln Maleachi 3,19-24)\". "
+        "Findest du das Kapitel nicht, nimm die Angabe in Klammern.",
         "",
         "**Was du in einem Schritt tust:** das Kapitel lesen und kurz darüber nachdenken. Wer mag, betet oder "
         "spricht mit anderen darüber.",

@@ -1,12 +1,14 @@
 # Der 3-Jahres-Plan in Teilen
 
-<!-- Erzeugt mit `python plan/teile_bauen.py` aus `read_plans/3y_plan_de.csv` (Reihenfolge) und `plan/teile.csv` (Einteilung, Titel, ein Satz je Teil). Nicht von Hand ändern, sondern die beiden Quellen. Joel und Maleachi sind auf Luther-Zählung umgestellt. -->
+<!-- Erzeugt mit `python plan/teile_bauen.py` aus `read_plans/3y_plan_de.csv` (Reihenfolge) und `plan/teile.csv` (Einteilung, Titel, ein Satz je Teil). Nicht von Hand ändern, sondern die beiden Quellen. Bei Joel und Maleachi stehen beide Kapitelzählungen. -->
 
 Die Bibel ist eine Sammlung vieler Bücher. Dieser Plan führt in 1.095 Schritten durch die 66 Bücher, die alle Kirchen gemeinsam haben. Ein Schritt ist ein Kapitel, manchmal zwei kurze oder ein paar Psalmen. Die Schritte sind zu 189 Teilen von 1 bis 8 Schritten zusammengefasst, ohne Datum. Jeder Teil hat einen Titel und einen Satz, worum es geht.
 
 **So liest du eine Angabe:** 1. Mose 3 heißt: Buch 1. Mose, Kapitel 3. Nehemia 9,5-37 heißt: Buch Nehemia, Kapitel 9, Verse 5 bis 37.
 
-**Wo du liest:** in der Lutherbibel 2017, als Buch, in einer Bibel-App oder online bei der Deutschen Bibelgesellschaft (die-bibel.de).
+**Wo du liest:** in einer deutschen Bibel deiner Wahl, als Buch oder in einer Bibel-App. Wir lesen in der Elberfelder Bibel von 1905, kostenlos zum Beispiel auf biblia.com ("Elberfelder 1905"). Wähl die Fassung mit der Jahreszahl 1905 im Namen; die neuere Elberfelder ist eine überarbeitete Fassung. Die Sprache von 1905 ist über hundert Jahre alt ("daß", "Kommet mir nach", Matthäus 4,19). Gott heißt dort oft "Jehova", eine alte Schreibweise seines Namens; andere Bibeln schreiben dafür "der HERR". Ist dir das zu holprig, nimm eine heutige Übersetzung. Der Plan passt genauso.
+
+**Joel und Maleachi:** Hier zählen Bibeln die Kapitel verschieden. Der Plan nennt an diesen Stellen beide Zählungen, etwa "Maleachi 4 (in vielen Bibeln Maleachi 3,19-24)". Findest du das Kapitel nicht, nimm die Angabe in Klammern.
 
 **Was du in einem Schritt tust:** das Kapitel lesen und kurz darüber nachdenken. Wer mag, betet oder spricht mit anderen darüber.
 
@@ -1706,8 +1708,8 @@ Schritte 835 bis 838. Gott versichert seinem müden, zweifelnden Volk seine Lieb
 
 - 835: Maleachi 1
 - 836: Maleachi 2
-- 837: Maleachi 3,1-18
-- 838: Maleachi 3,19-24
+- 837: Maleachi 3 (in vielen Bibeln Maleachi 3,1-18)
+- 838: Maleachi 4 (in vielen Bibeln Maleachi 3,19-24)
 
 Video: [BibleProject: Maleachi](https://youtu.be/J3Mm5McR0Ak)
 
@@ -1716,8 +1718,8 @@ Video: [BibleProject: Maleachi](https://youtu.be/J3Mm5McR0Ak)
 Schritte 839 bis 841. Heuschrecken verwüsten das Land, Joel ruft zur Umkehr, und Gott verheißt, seinen Geist über alle Menschen auszugießen.
 
 - 839: Joel 1
-- 840: Joel 2
-- 841: Joel 3 und 4
+- 840: Joel 2 (in vielen Bibeln Joel 2 und 3)
+- 841: Joel 3 (in vielen Bibeln Joel 4)
 
 Video: [BibleProject: Joel](https://youtu.be/qpNaQ2cMMlk)
 
