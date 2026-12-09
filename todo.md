@@ -21,6 +21,7 @@ Plan:
   - But you can do this at your own pace
 - Chronological but also focus on groupings of books and themes
   - We tell the story of the Bible as a single flow
+- After the first run, reformat to include a short test after each section
 
 Start interview process:
 
